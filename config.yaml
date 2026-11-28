@@ -1,0 +1,27 @@
+baseURL: https://mosamosa.github.io/
+defaultContentLanguage: ja
+locale: ja
+title: Nutty Niche Needs / N3
+theme: hugo-coder
+pagination:
+  pagerSize: 20
+menu:
+  main:
+  - name: Posts
+    url: /posts
+  - name: Projects
+    url: /projects
+params:
+  author: mosamosa
+  info: Niche Seeker
+  description: mosamosa's personal website
+  keywords: developer,streaming,livecast,peercast
+  hideFooter: true
+  since: 2006
+  colorScheme: dark
+  hideColorSchemeToggle: false
+  social:
+    - name: "Github"
+      icon: "fa-brands fa-github fa-2x"
+      weight: 1
+      url: https://github.com/mosamosa
